@@ -1,0 +1,27 @@
+[package]
+name = "emojikey"
+version = "1.1.0"
+edition = "2021"
+description = "A tiny, fast emoji picker for Windows 10/11 with Liquid Glass UI"
+license = "MIT"
+build = "build.rs"
+
+# Zero third-party dependencies: the UI talks to Win32, Direct2D and DirectWrite directly.
+[dependencies]
+
+[lib]
+name = "emojikey"
+path = "src/lib.rs"
+
+[[bin]]
+name = "EmojiKey"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+debug = false
+incremental = false

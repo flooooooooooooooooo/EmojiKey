@@ -1,0 +1,6 @@
+# Copy this file as gifs.txt next to emojikey.exe (or into %APPDATA%\EmojiKey).
+# One GIF per line:  label | link      (the label is shown in the GIFs section, max 12 characters)
+# Clicking it inserts the link; Discord, Telegram, WhatsApp, Slack... turn it into the animated GIF.
+# Find links on tenor.com / giphy.com (open a GIF, copy its link).
+#
+# wow | https://tenor.com/view/your-gif-here
