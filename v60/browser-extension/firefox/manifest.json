@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "EmojiKey emoji style",
+  "version": "1.5",
+  "description": "Shows the iPhone/Android emoji chosen in EmojiKey on sites that draw emoji as pictures (Discord, WhatsApp Web, ...).",
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": { "scripts": ["background.js"] },
+  "content_scripts": [
+    { "matches": ["<all_urls>"], "js": ["content.js"], "run_at": "document_start", "all_frames": true }
+  ],
+  "browser_specific_settings": { "gecko": { "id": "emojikey@local", "strict_min_version": "115.0" } }
+}
