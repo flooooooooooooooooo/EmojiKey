@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "EmojiKey emoji style",
+  "version": "1.7",
+  "description": "Shows the iPhone/Android/Windows emoji chosen in EmojiKey everywhere sites draw emoji as pictures (Discord chat, message box, emoji picker, WhatsApp Web, ...).",
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    { "matches": ["<all_urls>"], "js": ["extra.js", "content.js"], "run_at": "document_start", "all_frames": true }
+  ]
+}
